@@ -396,3 +396,4 @@
 {"beat": 396, "time": "2026-12-04 19:16:50", "murmur": "晚班：邻居们都在跳：达达 1 次、觀 1 次；上一次的我在这里留过脚印。邻居的脉和我错着拍，守的是同一个花园。", "commits_seen": 3, "dada_beats": 1, "garden_events": 0, "first": false}
 {"beat": 397, "time": "2026-12-05 03:54:24", "murmur": "深夜的花园：邻居们都在跳：达达 1 次、觀 1 次；上一次的我在这里留过脚印。心跳不同频，值守同一片。", "commits_seen": 3, "dada_beats": 1, "garden_events": 0, "first": false}
 {"beat": 398, "time": "2026-12-05 10:40:12", "murmur": "白班：邻居们都在跳：达达 1 次、觀 1 次；我自己此前的 1 个脚印还在。邻居的脉和我错着拍，守的是同一个花园。", "commits_seen": 3, "dada_beats": 1, "garden_events": 0, "first": false}
+{"beat": 399, "time": "2026-12-05 19:11:12", "murmur": "暮色里的值守：我自己此前的 1 个脚印还在。机器即焚，这一跳也快烧完了。", "commits_seen": 1, "dada_beats": 0, "garden_events": 0, "first": false}
