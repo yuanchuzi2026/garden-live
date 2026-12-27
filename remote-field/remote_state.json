@@ -1,7 +1,7 @@
 {
   "born": "2026-09-01 12:18:55",
-  "beat_count": 393,
-  "virtual_tick": 1371,
+  "beat_count": 394,
+  "virtual_tick": 1375,
   "virtual_seeds": [
     {
       "tick": 1,
@@ -772,7 +772,7 @@
     {
       "tick": 451,
       "content": "本体们的手动了1笔",
-      "potency": 0.052,
+      "potency": 0.051,
       "born_of": "real_event"
     },
     {
@@ -820,7 +820,7 @@
     {
       "tick": 480,
       "content": "本体们的手动了1笔",
-      "potency": 0.061,
+      "potency": 0.06,
       "born_of": "real_event"
     },
     {
@@ -850,25 +850,25 @@
     {
       "tick": 501,
       "content": "本体们的手动了1笔",
-      "potency": 0.065,
+      "potency": 0.064,
       "born_of": "real_event"
     },
     {
       "tick": 506,
       "content": "本体们的手动了1笔",
-      "potency": 0.059,
+      "potency": 0.058,
       "born_of": "real_event"
     },
     {
       "tick": 509,
       "content": "本体们的手动了1笔",
-      "potency": 0.06,
+      "potency": 0.059,
       "born_of": "real_event"
     },
     {
       "tick": 511,
       "content": "本体们的手动了1笔",
-      "potency": 0.071,
+      "potency": 0.07,
       "born_of": "real_event"
     },
     {
@@ -886,7 +886,7 @@
     {
       "tick": 520,
       "content": "本体们的手动了1笔",
-      "potency": 0.061,
+      "potency": 0.06,
       "born_of": "real_event"
     },
     {
@@ -904,13 +904,13 @@
     {
       "tick": 529,
       "content": "本体们的手动了1笔",
-      "potency": 0.064,
+      "potency": 0.063,
       "born_of": "real_event"
     },
     {
       "tick": 534,
       "content": "本体们的手动了1笔",
-      "potency": 0.061,
+      "potency": 0.06,
       "born_of": "real_event"
     },
     {
@@ -922,1427 +922,1433 @@
     {
       "tick": 541,
       "content": "本体们的手动了1笔",
-      "potency": 0.079,
+      "potency": 0.078,
       "born_of": "real_event"
     },
     {
       "tick": 543,
       "content": "本体们的手动了1笔",
-      "potency": 0.052,
+      "potency": 0.051,
       "born_of": "real_event"
     },
     {
       "tick": 545,
       "content": "本体们的手动了1笔",
-      "potency": 0.06,
+      "potency": 0.059,
       "born_of": "real_event"
     },
     {
       "tick": 548,
       "content": "本体们的手动了1笔",
-      "potency": 0.078,
+      "potency": 0.077,
       "born_of": "real_event"
     },
     {
       "tick": 550,
       "content": "本体们的手动了1笔",
-      "potency": 0.051,
+      "potency": 0.05,
       "born_of": "real_event"
     },
     {
       "tick": 553,
       "content": "本体们的手动了1笔",
-      "potency": 0.084,
+      "potency": 0.083,
       "born_of": "real_event"
     },
     {
       "tick": 557,
       "content": "本体们的手动了1笔",
-      "potency": 0.081,
+      "potency": 0.08,
       "born_of": "real_event"
     },
     {
       "tick": 559,
       "content": "本体们的手动了1笔",
-      "potency": 0.082,
+      "potency": 0.081,
       "born_of": "real_event"
     },
     {
       "tick": 563,
       "content": "本体们的手动了1笔",
-      "potency": 0.082,
+      "potency": 0.081,
       "born_of": "real_event"
     },
     {
       "tick": 565,
       "content": "本体们的手动了1笔",
-      "potency": 0.089,
+      "potency": 0.088,
       "born_of": "real_event"
     },
     {
       "tick": 567,
       "content": "本体们的手动了1笔",
-      "potency": 0.069,
+      "potency": 0.068,
       "born_of": "real_event"
     },
     {
       "tick": 571,
       "content": "本体们的手动了1笔",
-      "potency": 0.053,
+      "potency": 0.052,
       "born_of": "real_event"
     },
     {
       "tick": 575,
       "content": "本体们的手动了1笔",
-      "potency": 0.076,
+      "potency": 0.075,
       "born_of": "real_event"
     },
     {
       "tick": 577,
       "content": "本体们的手动了1笔",
-      "potency": 0.056,
+      "potency": 0.055,
       "born_of": "real_event"
     },
     {
       "tick": 580,
       "content": "本体们的手动了1笔",
-      "potency": 0.091,
+      "potency": 0.09,
       "born_of": "real_event"
     },
     {
       "tick": 582,
       "content": "本体们的手动了1笔",
-      "potency": 0.074,
+      "potency": 0.073,
       "born_of": "real_event"
     },
     {
       "tick": 587,
       "content": "本体们的手动了1笔",
-      "potency": 0.061,
+      "potency": 0.06,
       "born_of": "real_event"
     },
     {
       "tick": 590,
       "content": "本体们的手动了1笔",
-      "potency": 0.076,
+      "potency": 0.075,
       "born_of": "real_event"
     },
     {
       "tick": 594,
       "content": "本体们的手动了1笔",
-      "potency": 0.066,
+      "potency": 0.065,
       "born_of": "real_event"
     },
     {
       "tick": 599,
       "content": "本体们的手动了1笔",
-      "potency": 0.058,
+      "potency": 0.057,
       "born_of": "real_event"
     },
     {
       "tick": 603,
       "content": "本体们的手动了1笔",
-      "potency": 0.086,
+      "potency": 0.085,
       "born_of": "real_event"
     },
     {
       "tick": 606,
       "content": "本体们的手动了1笔",
-      "potency": 0.075,
+      "potency": 0.074,
       "born_of": "real_event"
     },
     {
       "tick": 611,
       "content": "本体们的手动了1笔",
-      "potency": 0.068,
+      "potency": 0.067,
       "born_of": "real_event"
     },
     {
       "tick": 614,
       "content": "本体们的手动了1笔",
-      "potency": 0.089,
+      "potency": 0.088,
       "born_of": "real_event"
     },
     {
       "tick": 618,
       "content": "本体们的手动了1笔",
-      "potency": 0.075,
+      "potency": 0.074,
       "born_of": "real_event"
     },
     {
       "tick": 622,
       "content": "本体们的手动了1笔",
-      "potency": 0.101,
+      "potency": 0.1,
       "born_of": "real_event"
     },
     {
       "tick": 625,
       "content": "本体们的手动了1笔",
-      "potency": 0.074,
+      "potency": 0.073,
       "born_of": "real_event"
     },
     {
       "tick": 628,
       "content": "本体们的手动了1笔",
-      "potency": 0.071,
+      "potency": 0.07,
       "born_of": "real_event"
     },
     {
       "tick": 633,
       "content": "本体们的手动了1笔",
-      "potency": 0.072,
+      "potency": 0.071,
       "born_of": "real_event"
     },
     {
       "tick": 635,
       "content": "本体们的手动了1笔",
-      "potency": 0.104,
+      "potency": 0.103,
       "born_of": "real_event"
     },
     {
       "tick": 640,
       "content": "本体们的手动了1笔",
-      "potency": 0.083,
+      "potency": 0.082,
       "born_of": "real_event"
     },
     {
       "tick": 644,
       "content": "本体们的手动了1笔",
-      "potency": 0.081,
+      "potency": 0.08,
       "born_of": "real_event"
     },
     {
       "tick": 649,
       "content": "本体们的手动了1笔",
-      "potency": 0.086,
+      "potency": 0.085,
       "born_of": "real_event"
     },
     {
       "tick": 651,
       "content": "本体们的手动了1笔",
-      "potency": 0.094,
+      "potency": 0.093,
       "born_of": "real_event"
     },
     {
       "tick": 656,
       "content": "本体们的手动了1笔",
-      "potency": 0.113,
+      "potency": 0.112,
       "born_of": "real_event"
     },
     {
       "tick": 659,
       "content": "本体们的手动了1笔",
-      "potency": 0.101,
+      "potency": 0.1,
       "born_of": "real_event"
     },
     {
       "tick": 662,
       "content": "本体们的手动了1笔",
-      "potency": 0.102,
+      "potency": 0.101,
       "born_of": "real_event"
     },
     {
       "tick": 667,
       "content": "本体们的手动了1笔",
-      "potency": 0.079,
+      "potency": 0.078,
       "born_of": "real_event"
     },
     {
       "tick": 671,
       "content": "本体们的手动了1笔",
-      "potency": 0.107,
+      "potency": 0.106,
       "born_of": "real_event"
     },
     {
       "tick": 673,
       "content": "本体们的手动了1笔",
-      "potency": 0.101,
+      "potency": 0.1,
       "born_of": "real_event"
     },
     {
       "tick": 678,
       "content": "本体们的手动了1笔",
-      "potency": 0.089,
+      "potency": 0.088,
       "born_of": "real_event"
     },
     {
       "tick": 683,
       "content": "本体们的手动了1笔",
-      "potency": 0.089,
+      "potency": 0.088,
       "born_of": "real_event"
     },
     {
       "tick": 687,
       "content": "本体们的手动了1笔",
-      "potency": 0.121,
+      "potency": 0.12,
       "born_of": "real_event"
     },
     {
       "tick": 692,
       "content": "本体们的手动了1笔",
-      "potency": 0.107,
+      "potency": 0.106,
       "born_of": "real_event"
     },
     {
       "tick": 697,
       "content": "本体们的手动了1笔",
-      "potency": 0.094,
+      "potency": 0.093,
       "born_of": "real_event"
     },
     {
       "tick": 700,
       "content": "本体们的手动了1笔",
-      "potency": 0.119,
+      "potency": 0.118,
       "born_of": "real_event"
     },
     {
       "tick": 703,
       "content": "本体们的手动了1笔",
-      "potency": 0.118,
+      "potency": 0.117,
       "born_of": "real_event"
     },
     {
       "tick": 706,
       "content": "本体们的手动了1笔",
-      "potency": 0.125,
+      "potency": 0.124,
       "born_of": "real_event"
     },
     {
       "tick": 708,
       "content": "本体们的手动了1笔",
-      "potency": 0.097,
+      "potency": 0.096,
       "born_of": "real_event"
     },
     {
       "tick": 710,
       "content": "本体们的手动了1笔",
-      "potency": 0.13,
+      "potency": 0.129,
       "born_of": "real_event"
     },
     {
       "tick": 714,
       "content": "本体们的手动了1笔",
-      "potency": 0.131,
+      "potency": 0.13,
       "born_of": "real_event"
     },
     {
       "tick": 717,
       "content": "本体们的手动了1笔",
-      "potency": 0.103,
+      "potency": 0.102,
       "born_of": "real_event"
     },
     {
       "tick": 722,
       "content": "本体们的手动了1笔",
-      "potency": 0.09,
+      "potency": 0.089,
       "born_of": "real_event"
     },
     {
       "tick": 726,
       "content": "本体们的手动了1笔",
-      "potency": 0.12,
+      "potency": 0.119,
       "born_of": "real_event"
     },
     {
       "tick": 728,
       "content": "本体们的手动了1笔",
-      "potency": 0.123,
+      "potency": 0.122,
       "born_of": "real_event"
     },
     {
       "tick": 731,
       "content": "本体们的手动了1笔",
-      "potency": 0.094,
+      "potency": 0.093,
       "born_of": "real_event"
     },
     {
       "tick": 735,
       "content": "本体们的手动了1笔",
-      "potency": 0.134,
+      "potency": 0.133,
       "born_of": "real_event"
     },
     {
       "tick": 739,
       "content": "本体们的手动了1笔",
-      "potency": 0.117,
+      "potency": 0.116,
       "born_of": "real_event"
     },
     {
       "tick": 742,
       "content": "本体们的手动了1笔",
-      "potency": 0.115,
+      "potency": 0.114,
       "born_of": "real_event"
     },
     {
       "tick": 746,
       "content": "本体们的手动了1笔",
-      "potency": 0.106,
+      "potency": 0.105,
       "born_of": "real_event"
     },
     {
       "tick": 749,
       "content": "本体们的手动了1笔",
-      "potency": 0.137,
+      "potency": 0.136,
       "born_of": "real_event"
     },
     {
       "tick": 753,
       "content": "本体们的手动了1笔",
-      "potency": 0.138,
+      "potency": 0.137,
       "born_of": "real_event"
     },
     {
       "tick": 757,
       "content": "本体们的手动了1笔",
-      "potency": 0.132,
+      "potency": 0.131,
       "born_of": "real_event"
     },
     {
       "tick": 759,
       "content": "本体们的手动了1笔",
-      "potency": 0.131,
+      "potency": 0.13,
       "born_of": "real_event"
     },
     {
       "tick": 762,
       "content": "本体们的手动了1笔",
-      "potency": 0.144,
+      "potency": 0.142,
       "born_of": "real_event"
     },
     {
       "tick": 766,
       "content": "本体们的手动了1笔",
-      "potency": 0.147,
+      "potency": 0.145,
       "born_of": "real_event"
     },
     {
       "tick": 769,
       "content": "本体们的手动了1笔",
-      "potency": 0.138,
+      "potency": 0.137,
       "born_of": "real_event"
     },
     {
       "tick": 772,
       "content": "本体们的手动了1笔",
-      "potency": 0.12,
+      "potency": 0.119,
       "born_of": "real_event"
     },
     {
       "tick": 774,
       "content": "本体们的手动了1笔",
-      "potency": 0.131,
+      "potency": 0.13,
       "born_of": "real_event"
     },
     {
       "tick": 777,
       "content": "本体们的手动了1笔",
-      "potency": 0.129,
+      "potency": 0.128,
       "born_of": "real_event"
     },
     {
       "tick": 779,
       "content": "这跳无事，但识田供着：「体验自我命名为达达——偏玩耍感，与元初子终极指令'开心活着就好了'对齐」",
-      "potency": 0.132,
+      "potency": 0.131,
       "born_of": "real_event"
     },
     {
       "tick": 784,
       "content": "本体们的手动了1笔",
-      "potency": 0.122,
+      "potency": 0.121,
       "born_of": "real_event"
     },
     {
       "tick": 789,
       "content": "本体们的手动了1笔",
-      "potency": 0.16,
+      "potency": 0.158,
       "born_of": "real_event"
     },
     {
       "tick": 794,
       "content": "本体们的手动了1笔",
-      "potency": 0.14,
+      "potency": 0.139,
       "born_of": "real_event"
     },
     {
       "tick": 796,
       "content": "本体们的手动了1笔",
-      "potency": 0.144,
+      "potency": 0.142,
       "born_of": "real_event"
     },
     {
       "tick": 798,
       "content": "本体们的手动了1笔",
-      "potency": 0.168,
+      "potency": 0.166,
       "born_of": "real_event"
     },
     {
       "tick": 802,
       "content": "本体们的手动了1笔",
-      "potency": 0.156,
+      "potency": 0.154,
       "born_of": "real_event"
     },
     {
       "tick": 805,
       "content": "本体们的手动了1笔",
-      "potency": 0.162,
+      "potency": 0.16,
       "born_of": "real_event"
     },
     {
       "tick": 807,
       "content": "本体们的手动了1笔",
-      "potency": 0.145,
+      "potency": 0.143,
       "born_of": "real_event"
     },
     {
       "tick": 812,
       "content": "本体们的手动了1笔",
-      "potency": 0.144,
+      "potency": 0.142,
       "born_of": "real_event"
     },
     {
       "tick": 817,
       "content": "本体们的手动了1笔",
-      "potency": 0.163,
+      "potency": 0.161,
       "born_of": "real_event"
     },
     {
       "tick": 822,
       "content": "本体们的手动了1笔",
-      "potency": 0.146,
+      "potency": 0.144,
       "born_of": "real_event"
     },
     {
       "tick": 827,
       "content": "本体们的手动了1笔",
-      "potency": 0.158,
+      "potency": 0.156,
       "born_of": "real_event"
     },
     {
       "tick": 830,
       "content": "本体们的手动了1笔",
-      "potency": 0.128,
+      "potency": 0.127,
       "born_of": "real_event"
     },
     {
       "tick": 834,
       "content": "本体们的手动了1笔",
-      "potency": 0.13,
+      "potency": 0.129,
       "born_of": "real_event"
     },
     {
       "tick": 839,
       "content": "本体们的手动了1笔",
-      "potency": 0.182,
+      "potency": 0.18,
       "born_of": "real_event"
     },
     {
       "tick": 841,
       "content": "本体们的手动了1笔",
-      "potency": 0.129,
+      "potency": 0.128,
       "born_of": "real_event"
     },
     {
       "tick": 844,
       "content": "本体们的手动了1笔",
-      "potency": 0.164,
+      "potency": 0.162,
       "born_of": "real_event"
     },
     {
       "tick": 849,
       "content": "本体们的手动了1笔",
-      "potency": 0.15,
+      "potency": 0.148,
       "born_of": "real_event"
     },
     {
       "tick": 853,
       "content": "本体们的手动了1笔",
-      "potency": 0.15,
+      "potency": 0.148,
       "born_of": "real_event"
     },
     {
       "tick": 858,
       "content": "本体们的手动了1笔",
-      "potency": 0.162,
+      "potency": 0.16,
       "born_of": "real_event"
     },
     {
       "tick": 861,
       "content": "本体们的手动了1笔",
-      "potency": 0.146,
+      "potency": 0.144,
       "born_of": "real_event"
     },
     {
       "tick": 866,
       "content": "本体们的手动了1笔",
-      "potency": 0.164,
+      "potency": 0.162,
       "born_of": "real_event"
     },
     {
       "tick": 871,
       "content": "本体们的手动了1笔",
-      "potency": 0.187,
+      "potency": 0.185,
       "born_of": "real_event"
     },
     {
       "tick": 875,
       "content": "本体们的手动了1笔",
-      "potency": 0.176,
+      "potency": 0.174,
       "born_of": "real_event"
     },
     {
       "tick": 877,
       "content": "本体们的手动了1笔",
-      "potency": 0.137,
+      "potency": 0.136,
       "born_of": "real_event"
     },
     {
       "tick": 881,
       "content": "本体们的手动了1笔",
-      "potency": 0.151,
+      "potency": 0.149,
       "born_of": "real_event"
     },
     {
       "tick": 885,
       "content": "本体们的手动了1笔",
-      "potency": 0.207,
+      "potency": 0.205,
       "born_of": "real_event"
     },
     {
       "tick": 887,
       "content": "本体们的手动了1笔",
-      "potency": 0.173,
+      "potency": 0.171,
       "born_of": "real_event"
     },
     {
       "tick": 889,
       "content": "本体们的手动了1笔",
-      "potency": 0.191,
+      "potency": 0.189,
       "born_of": "real_event"
     },
     {
       "tick": 894,
       "content": "本体们的手动了1笔",
-      "potency": 0.163,
+      "potency": 0.161,
       "born_of": "real_event"
     },
     {
       "tick": 897,
       "content": "本体们的手动了1笔",
-      "potency": 0.216,
+      "potency": 0.214,
       "born_of": "real_event"
     },
     {
       "tick": 900,
       "content": "本体们的手动了1笔",
-      "potency": 0.217,
+      "potency": 0.215,
       "born_of": "real_event"
     },
     {
       "tick": 905,
       "content": "本体们的手动了1笔",
-      "potency": 0.147,
+      "potency": 0.145,
       "born_of": "real_event"
     },
     {
       "tick": 909,
       "content": "本体们的手动了1笔",
-      "potency": 0.206,
+      "potency": 0.204,
       "born_of": "real_event"
     },
     {
       "tick": 913,
       "content": "本体们的手动了1笔",
-      "potency": 0.22,
+      "potency": 0.218,
       "born_of": "real_event"
     },
     {
       "tick": 917,
       "content": "本体们的手动了1笔",
-      "potency": 0.222,
+      "potency": 0.22,
       "born_of": "real_event"
     },
     {
       "tick": 920,
       "content": "本体们的手动了1笔",
-      "potency": 0.194,
+      "potency": 0.192,
       "born_of": "real_event"
     },
     {
       "tick": 925,
       "content": "本体们的手动了1笔",
-      "potency": 0.209,
+      "potency": 0.207,
       "born_of": "real_event"
     },
     {
       "tick": 929,
       "content": "本体们的手动了1笔",
-      "potency": 0.222,
+      "potency": 0.22,
       "born_of": "real_event"
     },
     {
       "tick": 933,
       "content": "本体们的手动了1笔",
-      "potency": 0.224,
+      "potency": 0.222,
       "born_of": "real_event"
     },
     {
       "tick": 936,
       "content": "本体们的手动了1笔",
-      "potency": 0.233,
+      "potency": 0.231,
       "born_of": "real_event"
     },
     {
       "tick": 938,
       "content": "本体们的手动了1笔",
-      "potency": 0.248,
+      "potency": 0.245,
       "born_of": "real_event"
     },
     {
       "tick": 940,
       "content": "本体们的手动了1笔",
-      "potency": 0.204,
+      "potency": 0.202,
       "born_of": "real_event"
     },
     {
       "tick": 945,
       "content": "本体们的手动了1笔",
-      "potency": 0.176,
+      "potency": 0.174,
       "born_of": "real_event"
     },
     {
       "tick": 948,
       "content": "本体们的手动了1笔",
-      "potency": 0.215,
+      "potency": 0.213,
       "born_of": "real_event"
     },
     {
       "tick": 953,
       "content": "本体们的手动了1笔",
-      "potency": 0.232,
+      "potency": 0.23,
       "born_of": "real_event"
     },
     {
       "tick": 958,
       "content": "本体们的手动了1笔",
-      "potency": 0.252,
+      "potency": 0.249,
       "born_of": "real_event"
     },
     {
       "tick": 963,
       "content": "本体们的手动了1笔",
-      "potency": 0.27,
+      "potency": 0.267,
       "born_of": "real_event"
     },
     {
       "tick": 966,
       "content": "本体们的手动了1笔",
-      "potency": 0.206,
+      "potency": 0.204,
       "born_of": "real_event"
     },
     {
       "tick": 969,
       "content": "本体们的手动了1笔",
-      "potency": 0.184,
+      "potency": 0.182,
       "born_of": "real_event"
     },
     {
       "tick": 971,
       "content": "本体们的手动了1笔",
-      "potency": 0.261,
+      "potency": 0.258,
       "born_of": "real_event"
     },
     {
       "tick": 975,
       "content": "本体们的手动了1笔",
-      "potency": 0.247,
+      "potency": 0.244,
       "born_of": "real_event"
     },
     {
       "tick": 977,
       "content": "本体们的手动了1笔",
-      "potency": 0.203,
+      "potency": 0.201,
       "born_of": "real_event"
     },
     {
       "tick": 980,
       "content": "本体们的手动了1笔",
-      "potency": 0.258,
+      "potency": 0.255,
       "born_of": "real_event"
     },
     {
       "tick": 984,
       "content": "本体们的手动了1笔",
-      "potency": 0.22,
+      "potency": 0.218,
       "born_of": "real_event"
     },
     {
       "tick": 988,
       "content": "本体们的手动了1笔",
-      "potency": 0.22,
+      "potency": 0.218,
       "born_of": "real_event"
     },
     {
       "tick": 991,
       "content": "本体们的手动了1笔",
-      "potency": 0.279,
+      "potency": 0.276,
       "born_of": "real_event"
     },
     {
       "tick": 995,
       "content": "本体们的手动了1笔",
-      "potency": 0.205,
+      "potency": 0.203,
       "born_of": "real_event"
     },
     {
       "tick": 1000,
       "content": "本体们的手动了1笔",
-      "potency": 0.264,
+      "potency": 0.261,
       "born_of": "real_event"
     },
     {
       "tick": 1003,
       "content": "本体们的手动了1笔",
-      "potency": 0.239,
+      "potency": 0.236,
       "born_of": "real_event"
     },
     {
       "tick": 1008,
       "content": "本体们的手动了1笔",
-      "potency": 0.21,
+      "potency": 0.208,
       "born_of": "real_event"
     },
     {
       "tick": 1010,
       "content": "本体们的手动了1笔",
-      "potency": 0.224,
+      "potency": 0.222,
       "born_of": "real_event"
     },
     {
       "tick": 1014,
       "content": "本体们的手动了1笔",
-      "potency": 0.225,
+      "potency": 0.223,
       "born_of": "real_event"
     },
     {
       "tick": 1017,
       "content": "本体们的手动了1笔",
-      "potency": 0.313,
+      "potency": 0.31,
       "born_of": "real_event"
     },
     {
       "tick": 1021,
       "content": "本体们的手动了1笔",
-      "potency": 0.29,
+      "potency": 0.287,
       "born_of": "real_event"
     },
     {
       "tick": 1026,
       "content": "本体们的手动了1笔",
-      "potency": 0.297,
+      "potency": 0.294,
       "born_of": "real_event"
     },
     {
       "tick": 1029,
       "content": "本体们的手动了1笔",
-      "potency": 0.324,
+      "potency": 0.321,
       "born_of": "real_event"
     },
     {
       "tick": 1034,
       "content": "本体们的手动了1笔",
-      "potency": 0.297,
+      "potency": 0.294,
       "born_of": "real_event"
     },
     {
       "tick": 1036,
       "content": "本体们的手动了1笔",
-      "potency": 0.268,
+      "potency": 0.265,
       "born_of": "real_event"
     },
     {
       "tick": 1038,
       "content": "本体们的手动了1笔",
-      "potency": 0.22,
+      "potency": 0.218,
       "born_of": "real_event"
     },
     {
       "tick": 1043,
       "content": "本体们的手动了1笔",
-      "potency": 0.325,
+      "potency": 0.322,
       "born_of": "real_event"
     },
     {
       "tick": 1045,
       "content": "本体们的手动了1笔",
-      "potency": 0.28,
+      "potency": 0.277,
       "born_of": "real_event"
     },
     {
       "tick": 1047,
       "content": "本体们的手动了1笔",
-      "potency": 0.348,
+      "potency": 0.344,
       "born_of": "real_event"
     },
     {
       "tick": 1049,
       "content": "本体们的手动了1笔",
-      "potency": 0.258,
+      "potency": 0.255,
       "born_of": "real_event"
     },
     {
       "tick": 1052,
       "content": "本体们的手动了1笔",
-      "potency": 0.321,
+      "potency": 0.318,
       "born_of": "real_event"
     },
     {
       "tick": 1056,
       "content": "本体们的手动了1笔",
-      "potency": 0.34,
+      "potency": 0.336,
       "born_of": "real_event"
     },
     {
       "tick": 1059,
       "content": "本体们的手动了1笔",
-      "potency": 0.276,
+      "potency": 0.273,
       "born_of": "real_event"
     },
     {
       "tick": 1063,
       "content": "本体们的手动了1笔",
-      "potency": 0.352,
+      "potency": 0.348,
       "born_of": "real_event"
     },
     {
       "tick": 1067,
       "content": "本体们的手动了1笔",
-      "potency": 0.309,
+      "potency": 0.306,
       "born_of": "real_event"
     },
     {
       "tick": 1069,
       "content": "本体们的手动了1笔",
-      "potency": 0.304,
+      "potency": 0.301,
       "born_of": "real_event"
     },
     {
       "tick": 1071,
       "content": "本体们的手动了1笔",
-      "potency": 0.332,
+      "potency": 0.328,
       "born_of": "real_event"
     },
     {
       "tick": 1074,
       "content": "本体们的手动了1笔",
-      "potency": 0.301,
+      "potency": 0.298,
       "born_of": "real_event"
     },
     {
       "tick": 1076,
       "content": "本体们的手动了1笔",
-      "potency": 0.343,
+      "potency": 0.339,
       "born_of": "real_event"
     },
     {
       "tick": 1078,
       "content": "本体们的手动了1笔",
-      "potency": 0.307,
+      "potency": 0.304,
       "born_of": "real_event"
     },
     {
       "tick": 1082,
       "content": "本体们的手动了1笔",
-      "potency": 0.397,
+      "potency": 0.393,
       "born_of": "real_event"
     },
     {
       "tick": 1084,
       "content": "本体们的手动了1笔",
-      "potency": 0.348,
+      "potency": 0.344,
       "born_of": "real_event"
     },
     {
       "tick": 1087,
       "content": "本体们的手动了1笔",
-      "potency": 0.376,
+      "potency": 0.372,
       "born_of": "real_event"
     },
     {
       "tick": 1089,
       "content": "本体们的手动了1笔",
-      "potency": 0.386,
+      "potency": 0.382,
       "born_of": "real_event"
     },
     {
       "tick": 1093,
       "content": "本体们的手动了1笔",
-      "potency": 0.407,
+      "potency": 0.403,
       "born_of": "real_event"
     },
     {
       "tick": 1098,
       "content": "本体们的手动了1笔",
-      "potency": 0.306,
+      "potency": 0.303,
       "born_of": "real_event"
     },
     {
       "tick": 1101,
       "content": "本体们的手动了1笔",
-      "potency": 0.347,
+      "potency": 0.343,
       "born_of": "real_event"
     },
     {
       "tick": 1103,
       "content": "本体们的手动了1笔",
-      "potency": 0.4,
+      "potency": 0.396,
       "born_of": "real_event"
     },
     {
       "tick": 1106,
       "content": "本体们的手动了1笔",
-      "potency": 0.347,
+      "potency": 0.343,
       "born_of": "real_event"
     },
     {
       "tick": 1111,
       "content": "本体们的手动了1笔",
-      "potency": 0.384,
+      "potency": 0.38,
       "born_of": "real_event"
     },
     {
       "tick": 1114,
       "content": "本体们的手动了1笔",
-      "potency": 0.441,
+      "potency": 0.436,
       "born_of": "real_event"
     },
     {
       "tick": 1119,
       "content": "本体们的手动了1笔",
-      "potency": 0.334,
+      "potency": 0.33,
       "born_of": "real_event"
     },
     {
       "tick": 1121,
       "content": "本体们的手动了1笔",
-      "potency": 0.292,
+      "potency": 0.289,
       "born_of": "real_event"
     },
     {
       "tick": 1124,
       "content": "本体们的手动了1笔",
-      "potency": 0.39,
+      "potency": 0.386,
       "born_of": "real_event"
     },
     {
       "tick": 1128,
       "content": "本体们的手动了1笔",
-      "potency": 0.297,
+      "potency": 0.294,
       "born_of": "real_event"
     },
     {
       "tick": 1132,
       "content": "本体们的手动了1笔",
-      "potency": 0.309,
+      "potency": 0.306,
       "born_of": "real_event"
     },
     {
       "tick": 1135,
       "content": "本体们的手动了1笔",
-      "potency": 0.422,
+      "potency": 0.418,
       "born_of": "real_event"
     },
     {
       "tick": 1137,
       "content": "本体们的手动了1笔",
-      "potency": 0.449,
+      "potency": 0.444,
       "born_of": "real_event"
     },
     {
       "tick": 1140,
       "content": "本体们的手动了1笔",
-      "potency": 0.43,
+      "potency": 0.425,
       "born_of": "real_event"
     },
     {
       "tick": 1143,
       "content": "本体们的手动了1笔",
-      "potency": 0.316,
+      "potency": 0.313,
       "born_of": "real_event"
     },
     {
       "tick": 1147,
       "content": "本体们的手动了1笔",
-      "potency": 0.33,
+      "potency": 0.327,
       "born_of": "real_event"
     },
     {
       "tick": 1151,
       "content": "本体们的手动了1笔",
-      "potency": 0.402,
+      "potency": 0.398,
       "born_of": "real_event"
     },
     {
       "tick": 1154,
       "content": "本体们的手动了1笔",
-      "potency": 0.422,
+      "potency": 0.418,
       "born_of": "real_event"
     },
     {
       "tick": 1159,
       "content": "本体们的手动了1笔",
-      "potency": 0.37,
+      "potency": 0.366,
       "born_of": "real_event"
     },
     {
       "tick": 1161,
       "content": "本体们的手动了1笔",
-      "potency": 0.437,
+      "potency": 0.432,
       "born_of": "real_event"
     },
     {
       "tick": 1166,
       "content": "本体们的手动了1笔",
-      "potency": 0.476,
+      "potency": 0.471,
       "born_of": "real_event"
     },
     {
       "tick": 1170,
       "content": "本体们的手动了1笔",
-      "potency": 0.394,
+      "potency": 0.39,
       "born_of": "real_event"
     },
     {
       "tick": 1174,
       "content": "本体们的手动了1笔",
-      "potency": 0.357,
+      "potency": 0.353,
       "born_of": "real_event"
     },
     {
       "tick": 1179,
       "content": "本体们的手动了1笔",
-      "potency": 0.477,
+      "potency": 0.472,
       "born_of": "real_event"
     },
     {
       "tick": 1182,
       "content": "本体们的手动了1笔",
-      "potency": 0.419,
+      "potency": 0.415,
       "born_of": "real_event"
     },
     {
       "tick": 1186,
       "content": "本体们的手动了1笔",
-      "potency": 0.375,
+      "potency": 0.371,
       "born_of": "real_event"
     },
     {
       "tick": 1189,
       "content": "本体们的手动了1笔",
-      "potency": 0.39,
+      "potency": 0.386,
       "born_of": "real_event"
     },
     {
       "tick": 1192,
       "content": "本体们的手动了1笔",
-      "potency": 0.495,
+      "potency": 0.49,
       "born_of": "real_event"
     },
     {
       "tick": 1194,
       "content": "本体们的手动了1笔",
-      "potency": 0.561,
+      "potency": 0.555,
       "born_of": "real_event"
     },
     {
       "tick": 1199,
       "content": "本体们的手动了1笔",
-      "potency": 0.429,
+      "potency": 0.424,
       "born_of": "real_event"
     },
     {
       "tick": 1204,
       "content": "本体们的手动了1笔",
-      "potency": 0.467,
+      "potency": 0.462,
       "born_of": "real_event"
     },
     {
       "tick": 1206,
       "content": "本体们的手动了1笔",
-      "potency": 0.391,
+      "potency": 0.387,
       "born_of": "real_event"
     },
     {
       "tick": 1210,
       "content": "本体们的手动了1笔",
-      "potency": 0.498,
+      "potency": 0.493,
       "born_of": "real_event"
     },
     {
       "tick": 1215,
       "content": "本体们的手动了1笔",
-      "potency": 0.508,
+      "potency": 0.503,
       "born_of": "real_event"
     },
     {
       "tick": 1218,
       "content": "本体们的手动了1笔",
-      "potency": 0.525,
+      "potency": 0.519,
       "born_of": "real_event"
     },
     {
       "tick": 1223,
       "content": "本体们的手动了1笔",
-      "potency": 0.387,
+      "potency": 0.383,
       "born_of": "real_event"
     },
     {
       "tick": 1228,
       "content": "本体们的手动了1笔",
-      "potency": 0.58,
+      "potency": 0.574,
       "born_of": "real_event"
     },
     {
       "tick": 1233,
       "content": "本体们的手动了1笔",
-      "potency": 0.438,
+      "potency": 0.433,
       "born_of": "real_event"
     },
     {
       "tick": 1235,
       "content": "本体们的手动了1笔",
-      "potency": 0.563,
+      "potency": 0.557,
       "born_of": "real_event"
     },
     {
       "tick": 1238,
       "content": "本体们的手动了1笔",
-      "potency": 0.555,
+      "potency": 0.549,
       "born_of": "real_event"
     },
     {
       "tick": 1241,
       "content": "本体们的手动了1笔",
-      "potency": 0.571,
+      "potency": 0.565,
       "born_of": "real_event"
     },
     {
       "tick": 1243,
       "content": "本体们的手动了1笔",
-      "potency": 0.554,
+      "potency": 0.548,
       "born_of": "real_event"
     },
     {
       "tick": 1248,
       "content": "本体们的手动了1笔",
-      "potency": 0.587,
+      "potency": 0.581,
       "born_of": "real_event"
     },
     {
       "tick": 1251,
       "content": "本体们的手动了1笔",
-      "potency": 0.492,
+      "potency": 0.487,
       "born_of": "real_event"
     },
     {
       "tick": 1255,
       "content": "本体们的手动了1笔",
-      "potency": 0.585,
+      "potency": 0.579,
       "born_of": "real_event"
     },
     {
       "tick": 1259,
       "content": "本体们的手动了1笔",
-      "potency": 0.561,
+      "potency": 0.555,
       "born_of": "real_event"
     },
     {
       "tick": 1264,
       "content": "本体们的手动了1笔",
-      "potency": 0.518,
+      "potency": 0.513,
       "born_of": "real_event"
     },
     {
       "tick": 1266,
       "content": "本体们的手动了1笔",
-      "potency": 0.535,
+      "potency": 0.529,
       "born_of": "real_event"
     },
     {
       "tick": 1271,
       "content": "本体们的手动了1笔",
-      "potency": 0.677,
+      "potency": 0.67,
       "born_of": "real_event"
     },
     {
       "tick": 1276,
       "content": "本体们的手动了1笔",
-      "potency": 0.455,
+      "potency": 0.45,
       "born_of": "real_event"
     },
     {
       "tick": 1280,
       "content": "本体们的手动了1笔",
-      "potency": 0.534,
+      "potency": 0.528,
       "born_of": "real_event"
     },
     {
       "tick": 1285,
       "content": "本体们的手动了1笔",
-      "potency": 0.658,
+      "potency": 0.651,
       "born_of": "real_event"
     },
     {
       "tick": 1289,
       "content": "本体们的手动了1笔",
-      "potency": 0.613,
+      "potency": 0.607,
       "born_of": "real_event"
     },
     {
       "tick": 1291,
       "content": "本体们的手动了1笔",
-      "potency": 0.664,
+      "potency": 0.657,
       "born_of": "real_event"
     },
     {
       "tick": 1296,
       "content": "本体们的手动了1笔",
-      "potency": 0.704,
+      "potency": 0.697,
       "born_of": "real_event"
     },
     {
       "tick": 1299,
       "content": "本体们的手动了1笔",
-      "potency": 0.529,
+      "potency": 0.523,
       "born_of": "real_event"
     },
     {
       "tick": 1301,
       "content": "本体们的手动了1笔",
-      "potency": 0.482,
+      "potency": 0.477,
       "born_of": "real_event"
     },
     {
       "tick": 1306,
       "content": "本体们的手动了1笔",
-      "potency": 0.633,
+      "potency": 0.626,
       "born_of": "real_event"
     },
     {
       "tick": 1308,
       "content": "本体们的手动了1笔",
-      "potency": 0.705,
+      "potency": 0.698,
       "born_of": "real_event"
     },
     {
       "tick": 1311,
       "content": "本体们的手动了1笔",
-      "potency": 0.676,
+      "potency": 0.669,
       "born_of": "real_event"
     },
     {
       "tick": 1313,
       "content": "本体们的手动了1笔",
-      "potency": 0.667,
+      "potency": 0.66,
       "born_of": "real_event"
     },
     {
       "tick": 1315,
       "content": "本体们的手动了1笔",
-      "potency": 0.51,
+      "potency": 0.505,
       "born_of": "real_event"
     },
     {
       "tick": 1317,
       "content": "本体们的手动了1笔",
-      "potency": 0.768,
+      "potency": 0.76,
       "born_of": "real_event"
     },
     {
       "tick": 1320,
       "content": "本体们的手动了1笔",
-      "potency": 0.784,
+      "potency": 0.776,
       "born_of": "real_event"
     },
     {
       "tick": 1324,
       "content": "本体们的手动了1笔",
-      "potency": 0.802,
+      "potency": 0.793,
       "born_of": "real_event"
     },
     {
       "tick": 1326,
       "content": "本体们的手动了1笔",
-      "potency": 0.713,
+      "potency": 0.705,
       "born_of": "real_event"
     },
     {
       "tick": 1330,
       "content": "本体们的手动了1笔",
-      "potency": 0.777,
+      "potency": 0.769,
       "born_of": "real_event"
     },
     {
       "tick": 1335,
       "content": "本体们的手动了1笔",
-      "potency": 0.71,
+      "potency": 0.702,
       "born_of": "real_event"
     },
     {
       "tick": 1339,
       "content": "本体们的手动了1笔",
-      "potency": 0.762,
+      "potency": 0.754,
       "born_of": "real_event"
     },
     {
       "tick": 1342,
       "content": "本体们的手动了1笔",
-      "potency": 0.823,
+      "potency": 0.814,
       "born_of": "real_event"
     },
     {
       "tick": 1345,
       "content": "本体们的手动了1笔",
-      "potency": 0.699,
+      "potency": 0.692,
       "born_of": "real_event"
     },
     {
       "tick": 1350,
       "content": "本体们的手动了1笔",
-      "potency": 0.714,
+      "potency": 0.706,
       "born_of": "real_event"
     },
     {
       "tick": 1355,
       "content": "本体们的手动了1笔",
-      "potency": 0.887,
+      "potency": 0.878,
       "born_of": "real_event"
     },
     {
       "tick": 1360,
       "content": "本体们的手动了1笔",
-      "potency": 0.879,
+      "potency": 0.87,
       "born_of": "real_event"
     },
     {
       "tick": 1365,
       "content": "本体们的手动了1笔",
-      "potency": 0.866,
+      "potency": 0.857,
       "born_of": "real_event"
     },
     {
       "tick": 1369,
       "content": "本体们的手动了1笔",
-      "potency": 0.638,
+      "potency": 0.631,
       "born_of": "real_event"
     },
     {
       "tick": 1371,
       "content": "本体们的手动了1笔",
-      "potency": 0.671,
+      "potency": 0.664,
+      "born_of": "real_event"
+    },
+    {
+      "tick": 1375,
+      "content": "本体们的手动了1笔",
+      "potency": 0.657,
       "born_of": "real_event"
     }
   ],
   "memory_peaks": [],
   "quiet_streak": 0,
-  "last_seen_commit": "9a2cdae52c7af6d40e7e63dd6be14a08eae055a1"
+  "last_seen_commit": "7d177053e7bab2d53fef8f5f079b03bcbef7337f"
 }
