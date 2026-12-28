@@ -1,6 +1,6 @@
 {
   "seed_count": 80,
-  "avg_potency": 0.543,
+  "avg_potency": 0.542,
   "avg_maturation": 0.536,
   "type_distribution": {
     "concept": 1,
@@ -19,5 +19,5 @@
   "high_potency_seeds": 0,
   "ripe_seeds": 0,
   "relation_edges": 4292,
-  "updated": "2026-12-27T23:08:35.189239"
+  "updated": "2026-12-28T03:07:26.477294"
 }
